@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Form and Table</title>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div>
+        <h1>My Feedback form</h1>
+        <div>
+            <ul>
+                <li>
+                    <label>Name:</label>
+                    <input type="text" />
+                </li>
+                <li>
+                    <label>Email:</label>
+                    <input type="text" />
+                </li>
+                <li>
+                    <label>Password:</label>
+                    <input type="text" />
+                </li>
+            </ul>
+        </div>
+
+        <div>
+            <ul>
+                <li>Please check all the emotions that apply to you:</li>
+                <ul>
+                    <li>
+                        <label>Angry
+                            <input type="checkbox" checked name="mood" value="angry" />
+                        </label>
+
+                    </li>
+                    <li><label>Sad
+                            <input type="checkbox" name="mood" value="sad" />
+                        </label></li>
+                    <li><label>Happy
+                            <input type="checkbox" name="mood" value="Happy" />
+                        </label></li>
+                    <li><label>Ambivalent
+                            <input type="checkbox" name="mood" value="ambivalent" />
+                        </label></li>
+
+                </ul>
+            </ul>
+        </div>
+        <div>
+            <ul>
+                <li>How satisfied were you with your service?</li>
+                <ul>
+                    <li>
+                        <label>Very Satisfied
+                            <input type="radio" checked name="agree" value="Very Satisfied" />
+                        </label>
+
+                    </li>
+                    <li><label>Satisfied
+                            <input type="radio" name="agree" value="Satisfied" />
+                        </label></li>
+                    <li><label>Didn't care
+                            <input type="radio" name="agree" value="Didn't care" />
+                        </label></li>
+                    <li><label>Very disatified
+                            <input type="radio" name="agree" value="Very disatified" />
+                        </label></li>
+
+                </ul>
+            </ul>
+        </div>
+
+        <ul>
+            <li><label>Further comments
+                    <textarea placeholder="Enter Comments here"></textarea>
+                </label>
+            </li>
+        </ul>
+        <ul>
+            <li><label>Bio photo:
+                    <input type="text" />
+                    <button class="btn">Choose...</button>
+                </label></li>
+        </ul>
+        <ul>
+            <li>
+                <label for="city">Location:</label>
+                <select id="city" name="city">
+                    <!-- This is the placeholder option -->
+                    <option value="" disabled selected>Select location</option>
+
+                    <!-- These are the actual city options -->
+                    <option value="lahore">Lahore</option>
+                    <option value="karachi">Karachi</option>
+                    <option value="islamabad">Islamabad</option>
+                    <option value="multan">Multan</option>
+                </select>
+            </li>
+
+
+        </ul>
+
+        <ul>
+            <li>
+                <button>Submit</button>
+            </li>
+        </ul>
+
+
+
+   <h1 class="timta"> Time Table</h1>
+        <table class="tabl" border="1" >
+            <tr>
+                <th> DayPeriod</th>
+                <th>9:30-10:20</th>
+                <th>10:20-11:10</th>
+                <th>11:10-12:00</th>
+                <th>12:00-12:40</th>
+                <th>12:40:1:30</th>
+                <th>1:30-2:20</th>
+                <th>2:20-3:10</th>
+                <th>3:10-4:00</th>
+            </tr>
+
+            <tr>
+                <th>Monday</th>
+                <td>Eng</td>
+                <td>Mat</td>
+                <td>Che</td>
+                <td rowspan="6" class="rotate" >LUNCH</td>
+                <td colspan="3">Lab</td>
+
+                <td>Phy</td>
+            </tr>
+
+            <tr>
+                <th>Tuesday</th>
+                <td colspan="3">LAB</td>
+
+                <td>Eng</td>
+                <td>Che</td>
+                <td>Mat</td>
+                <td>Sports</td>
+            </tr>
+
+            <tr>
+                <th>Wednesday</th>
+                <td>Mat</td>
+                <td>Phy</td>
+                <td>Eng</td>
+
+                <td>Che</td>
+                <td colspan="3">Library</td>
+            </tr>
+
+
+            <tr>
+                <th>Thursday</th>
+                <td>Phy</td>
+                <td>Eng</td>
+                <td>Che</td>
+                <td colspan="3">Lab</td>
+                <td>Mat</td>
+            </tr>
+
+            <tr>
+                <th>Friday</th>
+                <td colspan="3">LAB</td>
+
+                <td>Mat</td>
+                <td>Che</td>
+                <td>Eng</td>
+                <td>Phy</td>
+            </tr>
+            <th>Saturday</th>
+            <td>Eng</td>
+
+            <td>Che</td>
+            <td>Mat</td>
+            <td colspan="3">SEMINAR</td>
+            <td>SPORTS</td>
+
+            <tr>
+
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>

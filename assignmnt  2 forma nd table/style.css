@@ -1,0 +1,36 @@
+*body{
+    margin: 0px;
+    padding: 0px;
+}
+.btn{
+     padding: 2px;
+     width: 80px;
+     border-radius: 20px;
+    border: 1px solid black;
+     border-collapse: collapse;
+}
+
+
+.tabl {
+  border-collapse: collapse; /* merge borders */
+  text-align: center;
+   display: flex;
+   /* justify-items: center; */
+   justify-content: center;
+}
+
+.tabl th,
+.tabl td {
+  border: 1px solid black; /* one shared border for grid */
+  padding: 10px;
+}
+.timta{
+    text-align: center;
+}
+.rotate {
+  transform: rotate(270deg);   /* rotate the text 90° */
+  white-space: nowrap;         /* keep the word in one line */
+  text-align: center;          /* horizontal centering */
+  vertical-align: middle;      /* vertical centering */
+}
+
